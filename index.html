@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>WalrdTrip — Smart Travel Itinerary &amp; Trip Planner</title>
   <link rel="icon" type="image/png" href="WalrdTrip_logo_main.png" />
+  <script src="https://unpkg.com/lucide@latest"></script>
   <style>
     :root {
       --teal-dark: #0f766e;
@@ -76,6 +77,15 @@
       margin-top: 0;
       font-size: 20px;
       color: var(--teal-dark);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    h2 i,
+    h2 svg {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
     }
     p {
       margin-bottom: 0;
@@ -92,6 +102,22 @@
       padding: 16px;
       border-radius: 12px;
     }
+    .feature-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: #ccfbf1;
+      color: var(--teal-dark);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 10px;
+    }
+    .feature-icon i,
+    .feature-icon svg {
+      width: 20px;
+      height: 20px;
+    }
     .feature-card strong {
       display: block;
       color: var(--text-main);
@@ -103,8 +129,10 @@
       color: var(--text-muted);
     }
     .contact-email {
-      display: inline-block;
-      margin-top: 8px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 10px;
       padding: 8px 14px;
       background: #f0fdfa;
       color: var(--teal-dark);
@@ -112,6 +140,11 @@
       border-radius: 8px;
       font-weight: 600;
       text-decoration: none;
+    }
+    .contact-email i,
+    .contact-email svg {
+      width: 16px;
+      height: 16px;
     }
     footer {
       text-align: center;
@@ -132,7 +165,7 @@
 
   <main>
     <section>
-      <h2>About the App</h2>
+      <h2><i data-lucide="compass"></i>About the App</h2>
       <p>
         WalrdTrip is a mobile travel planning application that helps travelers organize upcoming trips,
         check live destination weather, build daily schedules, manage trip budgets, discover places, and
@@ -140,14 +173,17 @@
       </p>
       <div class="features-grid">
         <div class="feature-card">
+          <div class="feature-icon"><i data-lucide="calendar-days"></i></div>
           <strong>Daily Itineraries</strong>
           <span>Organize flights, hotels, and hour-by-hour plans with smart reminders.</span>
         </div>
         <div class="feature-card">
+          <div class="feature-icon"><i data-lucide="wallet"></i></div>
           <strong>Trip Budgets</strong>
           <span>Set spending targets and track travel expenses by category.</span>
         </div>
         <div class="feature-card">
+          <div class="feature-icon"><i data-lucide="users"></i></div>
           <strong>Friend Collaboration</strong>
           <span>Share trips and coordinate schedules together in real time.</span>
         </div>
@@ -155,7 +191,7 @@
     </section>
 
     <section id="pricing">
-      <h2>Subscription &amp; Billing</h2>
+      <h2><i data-lucide="credit-card"></i>Subscription &amp; Billing</h2>
       <p>
         WalrdTrip offers optional subscription access to unlock full planning, discovery, and
         collaboration features. Users can view, manage, or cancel their subscription anytime from
@@ -164,7 +200,7 @@
     </section>
 
     <section id="privacy">
-      <h2>Privacy &amp; Terms</h2>
+      <h2><i data-lucide="shield-check"></i>Privacy &amp; Terms</h2>
       <p>
         We respect your privacy. Account, trip, and preference data are used solely to provide and
         sync your travel planning experience. All subscription payments are processed securely through
@@ -173,14 +209,21 @@
     </section>
 
     <section id="contact">
-      <h2>Support Contact</h2>
+      <h2><i data-lucide="life-buoy"></i>Support Contact</h2>
       <p>For billing questions, cancellations, or technical support, reach us at:</p>
-      <a class="contact-email" href="mailto:support@walrdtrip.com">support@walrdtrip.com</a>
+      <a class="contact-email" href="mailto:support@walrdtrip.com">
+        <i data-lucide="mail"></i>
+        <span>support@walrdtrip.com</span>
+      </a>
     </section>
   </main>
 
   <footer>
     &copy; 2026 WalrdTrip. All rights reserved.
   </footer>
+
+  <script>
+    lucide.createIcons();
+  </script>
 </body>
 </html>
